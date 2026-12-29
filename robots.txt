@@ -1,0 +1,7 @@
+# GitHub Pages project root for https://charlaps.github.io/plumbing-sketch/
+# The public APS website lives in /site/. Search engines look for this file at
+# the project root, not inside the /site/ folder.
+User-agent: *
+Allow: /
+
+Sitemap: https://charlaps.github.io/plumbing-sketch/site/sitemap.xml
